@@ -1,0 +1,158 @@
+/* the 100vh and 100vw set the size of the body to fill the viewport (screen) */
+body {
+  height: 100vh;
+  width: 100vw;
+  display: block;
+  margin: 0;
+}
+/* build your layout */
+.top-row {
+  height: 70%;
+  width: 100%;
+  display: flex;
+  position: relative;
+}
+#character-text {
+  position: absolute;
+  top: 70%;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.middle-row {
+  height: 70%;
+  width: 100%;
+}
+.bottom-row {
+  height: 30%;
+  width: 100%;
+}
+.square {
+  height: 100%;
+  width: 50%;
+}
+.blue-icon:hover {
+  filter: drop-shadow(0 0 10px #1cbce8) drop-shadow(0 0 5px #85e21f);
+  transform: scale(0.8);
+}
+.pink-icon:hover {
+  filter: drop-shadow(0 0 10px #e81ce5) drop-shadow(0 0 5px #85e21f);
+  transform: scale(0.8);
+}
+.red-icon:hover {
+  filter: drop-shadow(0 0 10px #ba0b0b) drop-shadow(0 0 5px #f92d12);
+  transform: scale(0.8);
+}
+.dark-icon:hover {
+  filter: drop-shadow(0 0 10px #1cbce8) drop-shadow(0 0 5px #85e21f);
+}
+/* this will make ALL <img> elements at most 100% of their PARENT! */
+.middle-row img {
+  width: 200px;
+  height: 250px;
+  object-fit: contain;
+  display: block;
+}
+
+img {
+  max-height: 100%;
+  max-width: 100%;
+}
+/* this class goes on the PARENT div of the image! */
+.center-content {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+.translucent {
+  opacity: 0.5;
+}
+
+/* colors to see divs */
+.purple {
+  background-color: #523d64;
+}
+.green {
+  background-color: #85e21f;
+}
+.brown {
+  background-color: #964b00;
+}
+.gold {
+  background-color: #d3a047;
+}
+.light-orange {
+  background-color: #ff8d39;
+}
+.black {
+  background-color: #000000;
+}
+.slate {
+  background-color: #1e171f;
+}
+.dark-grey {
+  background-color: #3a3b3c;
+}
+.light-grey {
+  background-color: #d3d3d3;
+}
+.red {
+  background-color: #e25656;
+}
+/* enhance the UX */
+/*
+img:hover {
+  cursor: pointer;
+}
+img:active {
+  transform: scale(0.95);
+}
+*/
+
+/* PHONE / MOBILE DESIGN */
+
+/* PHONE / MOBILE DESIGN */
+
+@media screen and (max-width: 600px) {
+  @media screen and (max-width: 600px) {
+    .top-row {
+      height: 70%;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .middle-row {
+      height: 23.33%;
+      width: 100%;
+    }
+
+    #character-text {
+      height: 30%;
+      width: 100%;
+      font-size: 14px;
+    }
+
+    .bottom-row {
+      height: 30%;
+      width: 100%;
+    }
+  }
+}
+#character-text {
+  width: 100%;
+  height: 30%;
+  box-sizing: border-box;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: #ba2c2c;
+}
